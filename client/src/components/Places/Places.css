@@ -93,12 +93,15 @@
     margin: 2rem auto;
 }
 
-@media (min-width: 993px) and (max-width: 1280px)  {
+@media (min-width: 993px) and (max-width: 1280px) {
+    .places-content {
+        grid-template-columns: repeat(2, 40% 60%);
+    }
 
 }
 
 @media (min-width: 767px) and (max-width: 992px) {
-        .hero {
+    .hero {
         height: 500px;
     }
 
@@ -106,10 +109,18 @@
         margin-top: 60px;
     }
 
+    .places-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .filter-container {
+        padding: 1rem;
+    }
 }
 
 @media (min-width: 600px) and (max-width: 767px) {
-     .hero {
+    .hero {
         height: 400px;
     }
 
@@ -126,6 +137,9 @@
         width: 180px;
     }
 
+    .filter-container {
+        padding: 1rem;
+    }
 }
 
 @media only screen and (max-width: 600px) {
@@ -146,5 +160,12 @@
         width: 180px;
     }
 
+    .places-content {
+        display: flex;
+        flex-direction: column;
+    }
+    .filter-container {
+        padding: 1rem;
+    }
 
 }

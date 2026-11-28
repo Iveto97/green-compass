@@ -115,3 +115,109 @@
     width: 80%;
     margin-bottom: 20px;
 }
+
+.open-filter-btn {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 16px;
+    background: #294b35;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.filter-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(20, 30, 20, 0.65);
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.filter-modal {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #f8f4e9;
+    border-radius: 12px;
+    padding: 20px 16px;
+    color: var(--green-dark);
+}
+
+.close-filter-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    z-index: 2;
+    border: none;
+    background: transparent;
+    color: var(--green-dark);
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.open-filter-btn svg {
+    transform: rotate(-90deg);
+}
+
+.filter-modal .header-filter {
+    padding: 1.5rem 2rem;
+    margin: 0;
+}
+
+.filter-modal .category-container {
+    padding-left: 1rem;
+}
+
+.filter-modal .category-header.pl,
+.filter-modal .dropdown-menu-container.pl {
+    padding-left: 1rem;
+}
+
+.filter-modal .dropdown-menu-container {
+    width: 100%;
+}
+
+.filter-modal-actions {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.clear-filters-btn, .apply-filters-btn {
+    padding: 1rem;
+    border: none;
+    border-radius: 12px;
+    font-family: var(--font-body);
+    background: #294b35;
+    color: #fff;
+}
+
+@media (max-width: 767px) {
+
+
+}
+
+@media (max-width: 992px) {
+    .open-filter-btn {
+        display: flex;
+    }
+
+    .desktop-filter {
+        display: none;
+    }
+
+    .filter-modal-overlay {
+        display: flex;
+    }
+}

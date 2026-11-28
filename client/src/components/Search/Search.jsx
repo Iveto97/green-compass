@@ -1,10 +1,14 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import "./Search.css";
 
 import { FaSearch } from "react-icons/fa";
 
 export default function Search({ value, onSearch }) {
-  const [searchTerm, setSearchTerm] = useState("");
+  const [searchTerm, setSearchTerm] = useState(value.searchTerm);
+
+  useEffect(() => {
+    setSearchTerm(value.searchTerm);
+  }, [value.searchTerm]);
 
   return (
     <div className="search-container">
