@@ -33,6 +33,7 @@ app.get("/places/map", async (req, res) => {
             p.id,
             p.name,
             p.category,
+            p.main_category,
             pd.coordinates
          FROM places p
 
