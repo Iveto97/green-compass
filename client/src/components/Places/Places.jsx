@@ -14,7 +14,8 @@ export default function Places() {
   const [filters, setFilters] = useState({
     searchTerm: "",
     category: ["Всички"],
-    region: "Всички"
+    region: "Всички",
+    mainCategory: "Всички"
   });
 
   const { places, setPlaces } = useData();

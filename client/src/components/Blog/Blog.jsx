@@ -23,7 +23,8 @@ const Blog = () => {
   const [searchQuery, setSearchQuery] = useState({
     searchTerm: "",
     category: ["Всички"],
-    region: "Всички"
+    region: "Всички",
+    mainCategory: "Всички"
   });
 
   const { articles, fetchArticles } = useData();
